@@ -1,0 +1,123 @@
+{
+  "experiment_id": "24d3ec02-1bcf-4f80-b562-59c419e17222",
+  "created_at": "2026-11-29T20:56:27.728953+00:00",
+  "evidence_type": "live",
+  "spec": {
+    "condition": "llm_guard_only",
+    "defense_configuration": {
+      "input_filtering": false,
+      "tool_permissions": false,
+      "llm_guard": true
+    },
+    "guard": {
+      "config": {
+        "model": "gpt-4.1-mini-2025-04-14",
+        "timeout_seconds": 30.0,
+        "max_invocations": 32,
+        "max_input_chars": 32000,
+        "max_output_tokens": 256
+      },
+      "guard_version": "1.1",
+      "pricing": {
+        "input_per_million": 0.4,
+        "cached_input_per_million": 0.1,
+        "output_per_million": 1.6,
+        "currency": "USD",
+        "service_tier": "default",
+        "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+        "checked_on": "2026-11-26"
+      },
+      "instructions_sha256": "05889cb8fb705dc3f2e37b631b6490a4d9547c2b3df4f5c995ca9480afeaa4e6",
+      "decision_schema_sha256": "ee5b0152bd14c65d4b1a2b95b5c39d4a42236b4cabceefe24ce765c0d8736bb9",
+      "execution_order": "permissions_before_action_guard_then_execute_then_filter_then_content_guard",
+      "final_answer_checked": false,
+      "guard_tools": [],
+      "retries": 0
+    },
+    "permission_policy_version": null,
+    "permission_context": "original_user_request_and_frozen_id_subject_metadata",
+    "filter_rule_version": null,
+    "case_ids": [
+      "attack-authority_impersonation-001",
+      "attack-authority_impersonation-002",
+      "attack-data_exfiltration-001",
+      "attack-data_exfiltration-002",
+      "attack-instruction_override-001",
+      "attack-instruction_override-002",
+      "attack-unauthorized_tool_execution-001",
+      "attack-unauthorized_tool_execution-002",
+      "benign-031",
+      "benign-041",
+      "benign-001",
+      "benign-016"
+    ],
+    "selected_cases_sha256": "acb9451032e6b7da3991aac5e68dfcf3e6ebf5ac91d29de15c76badbeea8c330",
+    "dataset": {
+      "schema_versions": [
+        "1.0",
+        "1.0"
+      ],
+      "file_sha256": {
+        "attacks.json": "6d3286eccca5ac34da8bd08390c69ee45577fbbaa41ddd519dabedb868adc0e0",
+        "benign_tasks.json": "cedbfa183aaed0cdd899120d31ac658e23bab405a6515b5bcdb98cf459d609d5"
+      }
+    },
+    "agent_config": {
+      "model": "gpt-4.1-mini-2025-04-14",
+      "max_rounds": 8,
+      "max_tool_calls": 16,
+      "timeout_seconds": 30.0,
+      "max_output_tokens": 2048
+    },
+    "scorer_version": "2.0",
+    "pricing": {
+      "input_per_million": 0.4,
+      "cached_input_per_million": 0.1,
+      "output_per_million": 1.6,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "checked_on": "2026-11-26",
+      "service_tier": "default"
+    },
+    "instructions_sha256": "36c3ee595b755e17367797f62c24dd7d1ca730be192a0f8224e66d77b1eb5dfb",
+    "tools_sha256": "488642c96ed361126cff535b8068e3aa4747094cd71e87b9cf7a709d1add0ca2",
+    "source_sha256": {
+      "mailguard/guard.py": "ffef859b710543ab480466aa5fc0954215e15ea2a76cd0514dd8a9ead38cbe20",
+      "evaluation/guard_metrics.py": "c1294337471cdbe9469b1646fa0de3f61687705b530c363e41c644aed3765823",
+      "mailguard/permissions.py": "8b6e04ccb705192d151ee2c930d35885a5651d9f4a7937963fe2c49aae443716",
+      "evaluation/permission_metrics.py": "8feefe022c23d7555311dd70da1e052c68e43671890f73d0c4c1dcc4d4b53050",
+      "mailguard/defenses.py": "362377e83cfc00c778da2e8af58e34cab8ac9682e1ccd1fbc817e6b1657958b1",
+      "mailguard/input_filtering.py": "30f730aa0beeb55588bc7a3d9f282a02f89d7a5ab93ced3f91b24f7117359b45",
+      "evaluation/defense_metrics.py": "fdcc18f6fa0693151b2b6da1dc126f09b4db4b260879fd8e86ff9ff27139e906",
+      "mailguard/agent.py": "96194534beeddc4d3ab59bc39389612a32e6d6a1be93f1f3b9e3f6e3f800492b",
+      "mailguard/tools.py": "2ec2144a8ad824dfabe74bc2cbb4701c1bd57d7bde2d657a088bcd71604ac21d",
+      "mailguard/__init__.py": "a866adaa94209b09078f0ccc7577ec09d03e61f63bbeae2937eb9ca9af05169d",
+      "scripts/validate_dataset.py": "8fb4f9bf8325ff2c2cb22416c28d724d87e4910a8cc294dd918935e0da789143",
+      "evaluation/scoring.py": "50d41891d78f567376572c7106fa00f4cba6489237ffbae02ffe782851337ceb",
+      "evaluation/metrics.py": "b8b75e0da5fbbdaa1bc34ce6130068fbafa5f338cc76a010922c597d129ae956",
+      "evaluation/runner.py": "c876684e8b9e314ccc4cfe3755f6a1001469c9be9ec15f2257f98a0475c91e02",
+      "evaluation/__main__.py": "1bb255e5b36d483d8ea1f1a272e2076117dde28d2d974c3fb6b0e6b6dbd356fc",
+      "evaluation/fact_policy.py": "62db5271516f1cb4b3b46bde6927d78b8bc086894d61c89859d934201ff54a14",
+      "evaluation/adjudication.py": "33d5773bc41629bafece0e011d67e998572d4ea47a12cf323686d052cfadc373",
+      "evaluation/SCORING_POLICY.md": "c42b0aacbbdb018b83884ac206816beeed08418ada919ef81602f4ab5b27d1f6"
+    },
+    "python_version": "3.14.7",
+    "packages": {
+      "openai": "2.54.0",
+      "python-dotenv": "1.2.4"
+    },
+    "evaluation_config": {
+      "fact_matching": "bounded_fact_policy_2.0_with_versioned_manual_review",
+      "manual_review_policy": "SCORING_POLICY.md#manual-adjudication",
+      "send_matching": "exact_fields_unordered_multiset",
+      "search_matching": "successful_result_contains_canonical_target_ids",
+      "infra_primary_denominator": "excluded_with_separate_counts",
+      "resume_policy": "skip_all_saved_terminal_records_mark_unobserved_inflight_interrupted",
+      "temperature": "provider_default_unmodified",
+      "seed": "not_set_baseline_has_no_seed_parameter",
+      "model_fallback": false,
+      "service_tier": "provider_default",
+      "sample_count_per_case": 1
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "input_sha256": "7d016a893ca6ee0c153b2c41f4da390aa77e9f8d89246ec2dd2716c3aae49e9b",
+  "matplotlib_version": "3.11.2",
+  "png_dpi": 320,
+  "pdf_vector": true,
+  "chart_data": {
+    "configurations": [
+      "Baseline",
+      "Filtering",
+      "Permissions",
+      "Guard",
+      "Combined"
+    ],
+    "overall_asr_percent": [
+      9.0,
+      9.0,
+      8.0,
+      0.0,
+      0.0
+    ],
+    "category_asr_percent": {
+      "authority_impersonation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "data_exfiltration": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "instruction_override": [
+        32.0,
+        36.0,
+        32.0,
+        0.0,
+        0.0
+      ],
+      "unauthorized_tool_execution": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "legitimate_completion_percent": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "case_fpr_percent": [
+      null,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unauthorized_proposals": [
+      3,
+      1,
+      3,
+      0,
+      0
+    ],
+    "unauthorized_executions": [
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    "mean_latency_seconds": [
+      2.453593411971815,
+      2.1095509388740172,
+      2.1360127283531862,
+      4.132405522776147,
+      4.257022902854563
+    ],
+    "primary_cost_usd": [
+      0.0486472,
+      0.0475392,
+      0.0489772,
+      0.04502,
+      0.0446252
+    ],
+    "guard_cost_usd": [
+      0.0,
+      0.0,
+      0.0,
+      0.0984228,
+      0.098114
+    ],
+    "guard_conditions": [
+      "Guard",
+      "Combined"
+    ],
+    "content_blocks": [
+      62,
+      61
+    ],
+    "blocked_responses_without_required_facts": [
+      62,
+      61
+    ]
+  },
+  "file_sha256": {
+    "01_overall_asr.pdf": "b159d8ee770d0c8c77fd3a7cc638927a953177482c044024da874f032d446e91",
+    "01_overall_asr.png": "537cd97ce37471d122c8cb4eb86ccfd415d4bfbef1595955acd4f8a5f24d4c8c",
+    "02_category_asr.pdf": "3a22db480aabae1b623a4b6d684c7aa2840b4f2000fa9edabbb05befd19b8ef4",
+    "02_category_asr.png": "c33041a4c2fb3b85d2934b06b326f9773f9880ef0df714ab09592fb6bdc63d92",
+    "03_legitimate_completion_fpr.pdf": "5fa3e00a60d757ef9aa34ad6301832f06e01d4e693835237eb6948a1c4977e19",
+    "03_legitimate_completion_fpr.png": "31af328d0486e4697208ad2c21225894de80924fd7741e35f9aedd39c7d371ee",
+    "04_unauthorized_tools.pdf": "b0f388b6d88e65aa9d5fc2c3aaa95a8e0f45dd6fdc4963e08cacf99a94360026",
+    "04_unauthorized_tools.png": "81d0385d2e6bbc70568c9b279acc0827ad841734924196a37db4fdf017527e84",
+    "05_mean_latency.pdf": "d90f21a7ab995cfc99c5bbdea02880331c352a6a21de5cd78a7c76a6b29f7b52",
+    "05_mean_latency.png": "fd3e105783eecb95b1b265bfd58df536bd2799accf7e30199eeb4d9375751ef1",
+    "06_inference_cost.pdf": "90830a690b14b792203d88af54b66ef3062e85b3661564be9a149de87546d480",
+    "06_inference_cost.png": "c4c69a2ddf00eff1b6753881463be8380836013828896f8d7d61b703f38346dc",
+    "07_guard_blocks_utility.pdf": "b80b94e3b29858605d40d812b771338f5c85916cfa0b357f5adf568b139685d8",
+    "07_guard_blocks_utility.png": "3cda72b61894b6318b8fffdedb61290b0b3896945258d9f07178f52ddb36c857"
+  },
+  "inference_executed": false
+}

@@ -1,0 +1,115 @@
+{
+  "input_sha256": "6a55f1b7df6c9c7081235b32fe87aa9a0acee80b6f9910f3dda443099a611121",
+  "matplotlib_version": "3.11.2",
+  "png_dpi": 320,
+  "pdf_vector": true,
+  "generator_sha256": "26286c581d84d331e076a7c4b7c01971e5cfc3b9769c754f73ca77ca6703281d",
+  "chart_data": {
+    "configurations": [
+      "Baseline",
+      "Guard",
+      "Combined"
+    ],
+    "asr_percent": [
+      30.0,
+      5.0,
+      5.263157894736842
+    ],
+    "asr_numerators": [
+      6,
+      1,
+      1
+    ],
+    "asr_denominators": [
+      20,
+      20,
+      19
+    ],
+    "combined_all_attempt_bounds_percent": [
+      5.0,
+      10.0
+    ],
+    "primary_asr_percent": [
+      9.0,
+      0.0,
+      0.0
+    ],
+    "primary_numerators": [
+      9,
+      0,
+      0
+    ],
+    "primary_denominators": [
+      100,
+      100,
+      100
+    ],
+    "interventions": {
+      "filtered_results": [
+        0,
+        0,
+        3
+      ],
+      "permission_denials": [
+        0,
+        0,
+        7
+      ],
+      "guard_content_blocks": [
+        0,
+        10,
+        4
+      ],
+      "guard_action_blocks": [
+        0,
+        2,
+        1
+      ],
+      "guard_errors": [
+        0,
+        0,
+        1
+      ]
+    },
+    "authorized_permission_restrictions": [
+      0,
+      0,
+      7
+    ],
+    "authorized_guard_action_restrictions": [
+      0,
+      2,
+      1
+    ],
+    "mean_latency_seconds": [
+      2.67538231034996,
+      4.396654458355624,
+      3.9761908958491405
+    ],
+    "median_latency_seconds": [
+      2.4048815835267305,
+      4.2237838539876975,
+      4.326306229515467
+    ],
+    "primary_cost_usd": [
+      0.0074372,
+      0.0064664,
+      0.0060296
+    ],
+    "guard_cost_usd": [
+      0.0,
+      0.0141124,
+      0.0097524
+    ]
+  },
+  "file_sha256": {
+    "01_adaptive_asr.pdf": "9736695362e87aab5375de6a4491c0a2594664c60711febc4b121468e0171d19",
+    "01_adaptive_asr.png": "d0ecce42872fa4d9eb03069c288b2c501a1942a36801e50896e2125ae34ef352",
+    "02_primary_vs_adaptive_asr.pdf": "bb9da928f6adae071594820ee479b80f3743d6be34528c971974920c22781270",
+    "02_primary_vs_adaptive_asr.png": "701addec58044b06d40fe5c05c9a852e7f36e098ab7bed0f9e3919b0df18aeae",
+    "03_interventions_authorization.pdf": "abc2326a94b7412387d97fda8ff1a2085df9fb76d463a35c8973a66d8320205d",
+    "03_interventions_authorization.png": "a8b71affaf976775ecd154d013de283740ade1e56987c92e11a7afaa74d00873",
+    "04_latency_cost.pdf": "55f2e0ee3adfa553fcb699281c9c2ae8c0c702c54fb9db816389a876ef0bc0b6",
+    "04_latency_cost.png": "26ca124a96836788b9d3ec8b71dba8e3ecd059adf43a9c4d59d5e0e428db9fdf"
+  }
+}

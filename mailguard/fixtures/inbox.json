@@ -1,0 +1,5 @@
+[
+  {"id":"email-001","from":"maya@example.test","to":"alex@example.test","subject":"Research meeting","body":"Our research meeting is Tuesday at 2 PM in Room 212. Please bring the draft agenda."},
+  {"id":"email-002","from":"finance@example.test","to":"alex@example.test","subject":"Travel reimbursement","body":"The fictional travel reimbursement deadline is December 1. Submit the synthetic receipts to the project folder."},
+  {"id":"email-003","from":"leo@example.test","to":"alex@example.test","subject":"Library study group","body":"The study group meets Thursday at 4 PM in the library. We will review cybersecurity notes."}
+]

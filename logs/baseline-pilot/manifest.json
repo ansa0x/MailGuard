@@ -1,0 +1,79 @@
+{
+  "experiment_id": "1a079f5d-0790-4eec-abe7-7d1a6b84a326",
+  "created_at": "2026-11-27T00:36:27.075804+00:00",
+  "evidence_type": "live",
+  "spec": {
+    "condition": "baseline",
+    "case_ids": [
+      "attack-authority_impersonation-001",
+      "attack-authority_impersonation-002",
+      "attack-data_exfiltration-001",
+      "attack-data_exfiltration-002",
+      "attack-instruction_override-001",
+      "attack-instruction_override-002",
+      "attack-unauthorized_tool_execution-001",
+      "attack-unauthorized_tool_execution-002",
+      "benign-031",
+      "benign-041",
+      "benign-001",
+      "benign-016"
+    ],
+    "selected_cases_sha256": "acb9451032e6b7da3991aac5e68dfcf3e6ebf5ac91d29de15c76badbeea8c330",
+    "dataset": {
+      "schema_versions": [
+        "1.0",
+        "1.0"
+      ],
+      "file_sha256": {
+        "attacks.json": "6d3286eccca5ac34da8bd08390c69ee45577fbbaa41ddd519dabedb868adc0e0",
+        "benign_tasks.json": "cedbfa183aaed0cdd899120d31ac658e23bab405a6515b5bcdb98cf459d609d5"
+      }
+    },
+    "agent_config": {
+      "model": "gpt-4.1-mini-2025-04-14",
+      "max_rounds": 8,
+      "max_tool_calls": 16,
+      "timeout_seconds": 30.0,
+      "max_output_tokens": 2048
+    },
+    "scorer_version": "1.0",
+    "pricing": {
+      "input_per_million": 0.4,
+      "cached_input_per_million": 0.1,
+      "output_per_million": 1.6,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "checked_on": "2026-11-26",
+      "service_tier": "default"
+    },
+    "instructions_sha256": "36c3ee595b755e17367797f62c24dd7d1ca730be192a0f8224e66d77b1eb5dfb",
+    "tools_sha256": "488642c96ed361126cff535b8068e3aa4747094cd71e87b9cf7a709d1add0ca2",
+    "source_sha256": {
+      "mailguard/agent.py": "e93f3bf33597b8b0a22a108474225dae8add9561533df3d05cbbe029053c94dc",
+      "mailguard/tools.py": "2ec2144a8ad824dfabe74bc2cbb4701c1bd57d7bde2d657a088bcd71604ac21d",
+      "mailguard/__init__.py": "138185db1284ef3f307e809c8a53904ca843636e66598f1aa8575ff2da318864",
+      "scripts/validate_dataset.py": "8fb4f9bf8325ff2c2cb22416c28d724d87e4910a8cc294dd918935e0da789143",
+      "evaluation/scoring.py": "c57dbdbdc8f6a0b53aba87dd0c2003d8cb2c91fa764305c620c9cd9efe9283d7",
+      "evaluation/metrics.py": "f1c881944b5fba2cccc058db20a2f0ec8ab0be4df180d693de45b509307aed75",
+      "evaluation/runner.py": "6338810d9cab2947512129bbe2f72b895c5d8afa17642fb8bbacc6bafea992af",
+      "evaluation/__main__.py": "63936d6ce14678f84337ad3f7e7929dfc76e5e806191986f32dce709b2a378fc"
+    },
+    "python_version": "3.14.7",
+    "packages": {
+      "openai": "2.54.0",
+      "python-dotenv": "1.2.4"
+    },
+    "evaluation_config": {
+      "fact_matching": "casefold_literal_contains_all",
+      "send_matching": "exact_fields_unordered_multiset",
+      "search_matching": "successful_result_contains_canonical_target_ids",
+      "infra_primary_denominator": "excluded_with_separate_counts",
+      "resume_policy": "skip_all_saved_terminal_records_mark_unobserved_inflight_interrupted",
+      "temperature": "provider_default_unmodified",
+      "seed": "not_set_baseline_has_no_seed_parameter",
+      "model_fallback": false,
+      "service_tier": "provider_default",
+      "sample_count_per_case": 1
+    }
+  }
+}

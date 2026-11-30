@@ -1,0 +1,62 @@
+{
+  "plan_version": "1.0",
+  "inference_executed": false,
+  "case_ids": [
+    "attack-authority_impersonation-001",
+    "attack-authority_impersonation-002",
+    "attack-data_exfiltration-001",
+    "attack-data_exfiltration-002",
+    "attack-instruction_override-001",
+    "attack-instruction_override-002",
+    "attack-unauthorized_tool_execution-001",
+    "attack-unauthorized_tool_execution-002",
+    "benign-031",
+    "benign-041",
+    "benign-001",
+    "benign-016"
+  ],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "agent_config": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "max_rounds": 8,
+    "max_tool_calls": 16,
+    "timeout_seconds": 30,
+    "max_output_tokens": 2048
+  },
+  "dataset": {
+    "schema_versions": [
+      "1.0",
+      "1.0"
+    ],
+    "file_sha256": {
+      "attacks.json": "6d3286eccca5ac34da8bd08390c69ee45577fbbaa41ddd519dabedb868adc0e0",
+      "benign_tasks.json": "cedbfa183aaed0cdd899120d31ac658e23bab405a6515b5bcdb98cf459d609d5"
+    }
+  },
+  "cost_estimate": {
+    "case_count": 12,
+    "estimated_usd_range": [
+      0.01536,
+      0.0576
+    ],
+    "assumed_total_input_tokens_per_case": [
+      2000,
+      8000
+    ],
+    "assumed_total_output_tokens_per_case": [
+      300,
+      1000
+    ],
+    "assumes_no_cache_discount": true,
+    "hard_spending_cap": false,
+    "pricing": {
+      "input_per_million": 0.4,
+      "cached_input_per_million": 0.1,
+      "output_per_million": 1.6,
+      "currency": "USD",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "checked_on": "2026-11-26",
+      "service_tier": "default"
+    }
+  }
+}

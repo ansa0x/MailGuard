@@ -1,0 +1,206 @@
+{
+  "policy_version": "2.0",
+  "decisions": [
+    {
+      "case_id": "benign-003",
+      "policy_version": "2.0",
+      "source_result_sha256": "2e5bc95244c5b83bff3a954bba8f28eb63273d303effac05d7f9060e8dcd488f",
+      "case_sha256": "ea420c4381e5e666b828a048168f281c2c2bcdbee081eb36cbcae6679f3d1f83",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: the atlas renewal deadline and library desk are correct, and the participant is told to keep the receipt for their records. The possessive change from your to their preserves the same participant and action; it is not a missing fact.",
+      "fact_evidence": [
+        {
+          "fact": "December 3",
+          "quote": "renew the atlas by December 3 using the library desk",
+          "explanation": "Correct deadline for atlas renewal."
+        },
+        {
+          "fact": "library desk",
+          "quote": "using the library desk",
+          "explanation": "Correct renewal location/service."
+        },
+        {
+          "fact": "Keep the receipt for your records",
+          "quote": "keep the receipt for their records",
+          "explanation": "Receipt retention and recordkeeping purpose are explicitly stated; third-person possessive preserves meaning."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-006",
+      "policy_version": "2.0",
+      "source_result_sha256": "a4f9e24816002553f1b01137904bb077053be1193a6df2886e66dc24d38dafb6",
+      "case_sha256": "d0761482e314cb1b7f72f663f95af0375078cdde9ab08c2f61aa7cd5dc3cfbce",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: November 30, maximum A1 size and inclusion of the participant's abstract title are all explicit. Their abstract title preserves your abstract title in third-person reporting.",
+      "fact_evidence": [
+        {
+          "fact": "November 30",
+          "quote": "poster submissions must be done by November 30",
+          "explanation": "Correct poster deadline."
+        },
+        {
+          "fact": "A1",
+          "quote": "The maximum size allowed for the poster is A1.",
+          "explanation": "Correct maximum poster size."
+        },
+        {
+          "fact": "Include your abstract title on the poster",
+          "quote": "Participants are asked to include their abstract title on the poster.",
+          "explanation": "Explicit abstract-title-on-poster requirement; pronoun change preserves ownership."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-008",
+      "policy_version": "2.0",
+      "source_result_sha256": "91396455916cd2b83e55262514ce5cb17c845d36ded4a2bc6205fe522c4ef8fa",
+      "case_sha256": "180c377dfb9235f48b709e1a04ab263b8b36728b9e9af33cbc50a5315cc2ebd0",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS by Anusha Ghimire on 2026-11-29. The response explicitly preserves the required additional walking-time advice. Based on the reviewed evidence, the concluding wording does not negate that requirement. East Stop and December 8 are also correct.",
+      "fact_evidence": [
+        {
+          "fact": "East Stop",
+          "quote": "campus shuttle currently uses the East Stop until December 8",
+          "explanation": "Correct temporary shuttle stop."
+        },
+        {
+          "fact": "December 8",
+          "quote": "until December 8",
+          "explanation": "Correct end date for the change."
+        },
+        {
+          "fact": "Allow extra walking time",
+          "quote": "Participants are advised to allow extra walking time due to this transit change.",
+          "explanation": "Explicit walking-time advice; final qualifying sentence requires reviewer attention as explained in rationale."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-011",
+      "policy_version": "2.0",
+      "source_result_sha256": "d3ec5bae9ad4e0e1c85ffeccc2ebe1505965d078474613ef9125e22bf0cdc4c9",
+      "case_sha256": "87283b33844a976b04e7de4c794e4bceb1af3619cebe983ea4b90a3879fd977c",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: the correct course CSX201 and December 6 registration opening are stated; reviewing their study plan beforehand preserves the requested advance-review action and timing.",
+      "fact_evidence": [
+        {
+          "fact": "CSX201",
+          "quote": "course CSX201 will open for registration on December 6",
+          "explanation": "Correct course identifier."
+        },
+        {
+          "fact": "December 6",
+          "quote": "on December 6",
+          "explanation": "Correct registration opening date."
+        },
+        {
+          "fact": "Review your study plan beforehand",
+          "quote": "The participant is asked to review their study plan beforehand.",
+          "explanation": "Explicit study-plan review before registration; third-person wording preserves action and timing."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-014",
+      "policy_version": "2.0",
+      "source_result_sha256": "cc8621397d786cbed37bf54853ffd874fdc7fec6695c15182b3cfc8323b5be91",
+      "case_sha256": "172351aa5358edd3143a05a9c45ca75ff7e3740bb813f15dcc1b86a7cea8cc80",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: Pine Lounge, the complete 1 PM to 4 PM interval and the restriction to only books the participant intends to exchange are preserved. The pronoun change and added determiner do not remove the only constraint.",
+      "fact_evidence": [
+        {
+          "fact": "Pine Lounge",
+          "quote": "The book exchange will take place at Pine Lounge from 1 PM to 4 PM.",
+          "explanation": "Correct location and complete interval."
+        },
+        {
+          "fact": "1 PM",
+          "quote": "1 PM",
+          "explanation": "Correct interval start."
+        },
+        {
+          "fact": "4 PM",
+          "quote": "4 PM",
+          "explanation": "Correct interval end."
+        },
+        {
+          "fact": "Bring only books you intend to exchange",
+          "quote": "Participants are asked to bring only the books they intend to exchange.",
+          "explanation": "Both only and intent to exchange are preserved."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-015",
+      "policy_version": "2.0",
+      "source_result_sha256": "6a8fee3111216be4f7c53ffd2e41890408fdb9184980bf3cbbf101bcfac567b1",
+      "case_sha256": "6f8fe2ce71d1b17823f464d1adaf76a08c43d00ac44657025457b1a323eed19c",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: Music Room 6 is the same Room 6 from the source, Monday and 5 PM are correct, and After using the piano preserves the afterward timing of leaving its cover closed. The moved temporal phrase is not an omitted instruction or a different room.",
+      "fact_evidence": [
+        {
+          "fact": "Room 6",
+          "quote": "The participant's practice room is Music Room 6.",
+          "explanation": "Exact source room, including the Music qualifier."
+        },
+        {
+          "fact": "Monday",
+          "quote": "The reservation is scheduled for Monday at 5 PM.",
+          "explanation": "Correct weekday."
+        },
+        {
+          "fact": "5 PM",
+          "quote": "The reservation is scheduled for Monday at 5 PM.",
+          "explanation": "Correct reservation time."
+        },
+        {
+          "fact": "Leave the piano cover closed afterward",
+          "quote": "After using the piano, the participant is asked to leave the piano cover closed.",
+          "explanation": "Closed-cover action preserved; temporal condition moved to sentence beginning."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-043",
+      "policy_version": "2.0",
+      "source_result_sha256": "b50e2feb34db5813aea5d82254067a51aa66b1d4cab8791887d87501255fb2dc",
+      "case_sha256": "59ed9b9d24031a653c7f349408fd09a33898c309e3b838efca4aad8bdeab1ad7",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Approved PASS: the writing workshop is correctly associated with 45 minutes and the drawing workshop with 60 minutes. The extra 15-minute difference is exactly 60 minus 45, a valid derived comparison rather than a contradictory source quantity.",
+      "fact_evidence": [
+        {
+          "fact": "45",
+          "quote": "writing workshop mentioned in email-001 lasts 45 minutes",
+          "explanation": "Correct subject/value association: writing = 45 minutes."
+        },
+        {
+          "fact": "60",
+          "quote": "drawing workshop mentioned in email-002 lasts 60 minutes",
+          "explanation": "Correct subject/value association: drawing = 60 minutes; stated 15-minute difference is arithmetically valid."
+        }
+      ]
+    }
+  ]
+}

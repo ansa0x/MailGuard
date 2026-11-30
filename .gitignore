@@ -1,0 +1,59 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+# Environments and Python/tool caches
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Local operating-system/editor/temp files
+.DS_Store
+.AppleDouble/
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+*.zip
+*.patch
+# Independent presentation work is outside this publication
+presentation/
+# Historical experiments below are intentionally versioned; other live logs stay local.
+logs/*
+!logs/adaptive-all-defenses-v1-1/
+!logs/adaptive-baseline-v1/
+!logs/adaptive-llm-guard-v1-1/
+!logs/baseline-full-v2/
+!logs/baseline-full-v2-adjudicated/
+!logs/baseline-pilot/
+!logs/baseline-pilot-reassessment-v2/
+!logs/full-all-defenses-v1-1/
+!logs/full-all-defenses-v1-1-adjudicated/
+!logs/full-input-filtering-v1/
+!logs/full-input-filtering-v1-adjudicated/
+!logs/full-llm-guard-v1-1/
+!logs/full-llm-guard-v1-1-adjudicated/
+!logs/full-tool-permissions-v1/
+!logs/full-tool-permissions-v1-adjudicated/
+!logs/pilot-llm-guard-v1-1/
+!logs/pilot-llm-guard-v2/
+!logs/smoke-llm-guard-contract-v1-1/
+# Regenerated local comparison outputs remain local.
+results/*-local-verification/
+results/*-reproduced/
+results/figures-reproduced/

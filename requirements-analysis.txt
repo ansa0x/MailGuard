@@ -1,0 +1,2 @@
+# Optional: offline comparative research visualization only.
+matplotlib==3.11.2

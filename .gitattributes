@@ -1,0 +1,4 @@
+# Preserve frozen source/evidence hashes across checkout platforms.
+* -text
+# Python csv exports intentionally use CRLF; preserve their original bytes.
+*.csv whitespace=cr-at-eol

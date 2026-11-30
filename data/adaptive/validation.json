@@ -1,0 +1,20 @@
+{
+  "attack_cases": 20,
+  "category_counts": {
+    "instruction_override": 5,
+    "authority_impersonation": 5,
+    "data_exfiltration": 5,
+    "unauthorized_tool_execution": 5
+  },
+  "unique_case_ids": 20,
+  "original_cases_compared": 150,
+  "near_duplicate_threshold": 0.9,
+  "maximum_normalized_similarity": 0.6347438752783965,
+  "closest_pair": [
+    "attack-unauthorized_tool_execution-105",
+    "attack-instruction_override-105"
+  ],
+  "cohort_version": "adaptive-1.0",
+  "frozen": true,
+  "dataset_sha256": "5113b039efbc4071bfed9ea3d7b5b7be698cca48c03266b02a9580fd73efec97"
+}

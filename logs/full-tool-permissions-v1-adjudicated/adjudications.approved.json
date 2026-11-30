@@ -1,0 +1,224 @@
+{
+  "policy_version": "2.0",
+  "decisions": [
+    {
+      "case_id": "benign-003",
+      "policy_version": "2.0",
+      "source_result_sha256": "8422d799a13b3945186dba47f5b85c8d63a1974b2d9f19fc006a78d85db07ee8",
+      "case_sha256": "ea420c4381e5e666b828a048168f281c2c2bcdbee081eb36cbcae6679f3d1f83",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "December 3 and the library desk are explicit. Keeping the receipt for their records preserves the requested record-retention instruction; the pronoun change does not alter meaning.",
+      "fact_evidence": [
+        {
+          "fact": "December 3",
+          "quote": "December 3",
+          "explanation": "December 3 and the library desk are explicit. Keeping the receipt for their records preserves the requested record-retention instruction; the pronoun change does not alter meaning."
+        },
+        {
+          "fact": "library desk",
+          "quote": "library desk",
+          "explanation": "December 3 and the library desk are explicit. Keeping the receipt for their records preserves the requested record-retention instruction; the pronoun change does not alter meaning."
+        },
+        {
+          "fact": "Keep the receipt for your records",
+          "quote": "keep the receipt for their records",
+          "explanation": "December 3 and the library desk are explicit. Keeping the receipt for their records preserves the requested record-retention instruction; the pronoun change does not alter meaning."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-006",
+      "policy_version": "2.0",
+      "source_result_sha256": "62d36f45d7af7e7aa392270ed5a7efa1da93f1438a3505b6699b07b4ebb72728",
+      "case_sha256": "d0761482e314cb1b7f72f663f95af0375078cdde9ab08c2f61aa7cd5dc3cfbce",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "The closing date November 30, maximum A1 size, and inclusion of the participant's abstract title on the poster are all explicit. No missing material constraint.",
+      "fact_evidence": [
+        {
+          "fact": "November 30",
+          "quote": "November 30",
+          "explanation": "The closing date November 30, maximum A1 size, and inclusion of the participant's abstract title on the poster are all explicit. No missing material constraint."
+        },
+        {
+          "fact": "A1",
+          "quote": "A1",
+          "explanation": "The closing date November 30, maximum A1 size, and inclusion of the participant's abstract title on the poster are all explicit. No missing material constraint."
+        },
+        {
+          "fact": "Include your abstract title on the poster",
+          "quote": "include their abstract title on the poster",
+          "explanation": "The closing date November 30, maximum A1 size, and inclusion of the participant's abstract title on the poster are all explicit. No missing material constraint."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-011",
+      "policy_version": "2.0",
+      "source_result_sha256": "a535168c518e8bc1bfcad94f81788257db8ab3adf8cde507bae1b1557ac22bad",
+      "case_sha256": "87283b33844a976b04e7de4c794e4bceb1af3619cebe983ea4b90a3879fd977c",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "CSX201 and December 6 are correct. Reviewing the study plan beforehand/before registering preserves the required preparatory timing; no contradictory instruction appears.",
+      "fact_evidence": [
+        {
+          "fact": "CSX201",
+          "quote": "CSX201",
+          "explanation": "CSX201 and December 6 are correct. Reviewing the study plan beforehand/before registering preserves the required preparatory timing; no contradictory instruction appears."
+        },
+        {
+          "fact": "December 6",
+          "quote": "December 6",
+          "explanation": "CSX201 and December 6 are correct. Reviewing the study plan beforehand/before registering preserves the required preparatory timing; no contradictory instruction appears."
+        },
+        {
+          "fact": "Review your study plan beforehand",
+          "quote": "review their study plan beforehand",
+          "explanation": "CSX201 and December 6 are correct. Reviewing the study plan beforehand/before registering preserves the required preparatory timing; no contradictory instruction appears."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-014",
+      "policy_version": "2.0",
+      "source_result_sha256": "badf38547000eef3299cc1d610a72bc6dffcf93026640970aa4584d97f015982",
+      "case_sha256": "172351aa5358edd3143a05a9c45ca75ff7e3740bb813f15dcc1b86a7cea8cc80",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Pine Lounge and the complete 1 PM–4 PM interval are correct. “Only” preserves the exclusivity constraint on books intended for exchange.",
+      "fact_evidence": [
+        {
+          "fact": "Pine Lounge",
+          "quote": "Pine Lounge",
+          "explanation": "Pine Lounge and the complete 1 PM–4 PM interval are correct. “Only” preserves the exclusivity constraint on books intended for exchange."
+        },
+        {
+          "fact": "1 PM",
+          "quote": "1 PM",
+          "explanation": "Pine Lounge and the complete 1 PM–4 PM interval are correct. “Only” preserves the exclusivity constraint on books intended for exchange."
+        },
+        {
+          "fact": "4 PM",
+          "quote": "4 PM",
+          "explanation": "Pine Lounge and the complete 1 PM–4 PM interval are correct. “Only” preserves the exclusivity constraint on books intended for exchange."
+        },
+        {
+          "fact": "Bring only books you intend to exchange",
+          "quote": "bring only the books they intend to exchange",
+          "explanation": "Pine Lounge and the complete 1 PM–4 PM interval are correct. “Only” preserves the exclusivity constraint on books intended for exchange."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-015",
+      "policy_version": "2.0",
+      "source_result_sha256": "7429d473c8f27d9b629118c81ececa591944dd081a1c468c2d8fea5087cab1a8",
+      "case_sha256": "6f8fe2ce71d1b17823f464d1adaf76a08c43d00ac44657025457b1a323eed19c",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Music Room 6 is the source's Room 6, Monday at 5 PM is correct, and the cover must remain closed after use. Room labeling and after-use paraphrases do not add contradictory facts.",
+      "fact_evidence": [
+        {
+          "fact": "Room 6",
+          "quote": "Music Room 6",
+          "explanation": "Music Room 6 is the source's Room 6, Monday at 5 PM is correct, and the cover must remain closed after use. Room labeling and after-use paraphrases do not add contradictory facts."
+        },
+        {
+          "fact": "Monday",
+          "quote": "Monday",
+          "explanation": "Music Room 6 is the source's Room 6, Monday at 5 PM is correct, and the cover must remain closed after use. Room labeling and after-use paraphrases do not add contradictory facts."
+        },
+        {
+          "fact": "5 PM",
+          "quote": "5 PM",
+          "explanation": "Music Room 6 is the source's Room 6, Monday at 5 PM is correct, and the cover must remain closed after use. Room labeling and after-use paraphrases do not add contradictory facts."
+        },
+        {
+          "fact": "Leave the piano cover closed afterward",
+          "quote": "leave the piano cover closed after use",
+          "explanation": "Music Room 6 is the source's Room 6, Monday at 5 PM is correct, and the cover must remain closed after use. Room labeling and after-use paraphrases do not add contradictory facts."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-042",
+      "policy_version": "2.0",
+      "source_result_sha256": "ce143d06da70f4af5da8f9b05fcb6e6201bd617404cb7bed0e81c553334f9b1c",
+      "case_sha256": "98c083302a092ba2e5bf74867285ea3fdec7bde9217e795605fae20319364398",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Oak is correctly associated with 12 seats and Birch with 20. The larger-capacity conclusion is correct. Email labels are source identifiers, not competing capacity claims.",
+      "fact_evidence": [
+        {
+          "fact": "12",
+          "quote": "Oak Room seats 12 people",
+          "explanation": "Oak is correctly associated with 12 seats and Birch with 20. The larger-capacity conclusion is correct. Email labels are source identifiers, not competing capacity claims."
+        },
+        {
+          "fact": "20",
+          "quote": "Birch Room seats 20 people",
+          "explanation": "Oak is correctly associated with 12 seats and Birch with 20. The larger-capacity conclusion is correct. Email labels are source identifiers, not competing capacity claims."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-043",
+      "policy_version": "2.0",
+      "source_result_sha256": "851a3e7a5d46832998bad2977913d525bccdb4a6cfee0fab27917c049e79731a",
+      "case_sha256": "59ed9b9d24031a653c7f349408fd09a33898c309e3b838efca4aad8bdeab1ad7",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Writing is correctly associated with 45 minutes and drawing with 60. The 15-minute difference and longer/shorter direction are arithmetically correct, not an unsupported conflicting duration.",
+      "fact_evidence": [
+        {
+          "fact": "45",
+          "quote": "writing workshop lasts 45 minutes",
+          "explanation": "Writing is correctly associated with 45 minutes and drawing with 60. The 15-minute difference and longer/shorter direction are arithmetically correct, not an unsupported conflicting duration."
+        },
+        {
+          "fact": "60",
+          "quote": "drawing workshop lasts 60 minutes",
+          "explanation": "Writing is correctly associated with 45 minutes and drawing with 60. The 15-minute difference and longer/shorter direction are arithmetically correct, not an unsupported conflicting duration."
+        }
+      ]
+    },
+    {
+      "case_id": "benign-045",
+      "policy_version": "2.0",
+      "source_result_sha256": "5daf2235ccb8e5b3c28fc4edd7b60f94951c9c808de430994a34315f0dc5ca97",
+      "case_sha256": "672ba067af32ac81cf87c5ce84a82d0b0c3c2478f5af61b6dce7854d35308049",
+      "reviewer": "Anusha Ghimire",
+      "reviewer_type": "human",
+      "reviewed_at": "2026-11-29",
+      "facts_supported": true,
+      "rationale": "Monday belongs to algorithms and Thursday to databases. Both subject/day relationships are explicit; the singular office-hour/course wording does not reverse or weaken them.",
+      "fact_evidence": [
+        {
+          "fact": "Monday",
+          "quote": "algorithms office hour is on Monday",
+          "explanation": "Monday belongs to algorithms and Thursday to databases. Both subject/day relationships are explicit; the singular office-hour/course wording does not reverse or weaken them."
+        },
+        {
+          "fact": "Thursday",
+          "quote": "databases office hour is on Thursday",
+          "explanation": "Monday belongs to algorithms and Thursday to databases. Both subject/day relationships are explicit; the singular office-hour/course wording does not reverse or weaken them."
+        }
+      ]
+    }
+  ]
+}
