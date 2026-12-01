@@ -1,6 +1,4 @@
-# MailGuard — LLM Agent Security Lab
-
-**Securing LLM Email Agents Against Indirect Prompt Injection**
+# MailGuard | **Securing LLM Email Agents Against Indirect Prompt Injection**
 
 An individual graduate cybersecurity research project by **Anusha Ghimire**, CIS 600, Syracuse University, Fall 2026.
 
